@@ -6,6 +6,7 @@ import io.vertx.ext.web.RoutingContext;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.eclipse.microprofile.config.inject.ConfigProperty;
+import org.eclipse.microprofile.openapi.annotations.Operation;
 
 @ApplicationScoped
 public class LandingRoute {
@@ -23,6 +24,7 @@ public class LandingRoute {
     String hash;
 
     @Route(path = "/", methods = Route.HttpMethod.GET)
+    @Operation(hidden = true)
     public void landing(RoutingContext rc) {
         rc
                 .response()
@@ -31,6 +33,7 @@ public class LandingRoute {
     }
 
     @Route(path = "/ams_verification_hash", methods = Route.HttpMethod.GET)
+    @Operation(hidden = true)
     public void amsVerificationHash(RoutingContext rc) {
         rc
                 .response()

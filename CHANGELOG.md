@@ -48,6 +48,11 @@ According to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) , the
   Credits Balance Report.
 - [#298](https://github.com/ARGOeu/argo-accounting/pull/298) - ACC-1874 Runtime
   Per-Project Enablement of Credit Management.
+- [#307](https://github.com/ARGOeu/argo-accounting/pull/307) - ACC-1886 Rework
+  balance endpoint to point-in-time, policy-anchored semantics.
+- [#312](https://github.com/ARGOeu/argo-accounting/pull/312) - ACC-425 Separate
+  client and system administrator endpoints in OpenAPI / Swagger UI.
+
 
 ## 1.8.1 - 2025-12-09
 
